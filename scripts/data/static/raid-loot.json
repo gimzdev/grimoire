@@ -1,0 +1,59 @@
+{
+  "source": [
+    "Players’ drops as Wowhead’s loot guides list them",
+    "https://www.wowhead.com/forever/guide/raids/hyjal-summit/rewards-loot-item-levels"
+  ],
+  "pages": [
+    "https://www.wowhead.com/forever/guide/raids/hyjal-summit/rewards-loot-item-levels",
+    "https://www.wowhead.com/forever/guide/raids/barrow-deeps/rewards-loot-item-levels",
+    "https://www.wowhead.com/forever/guide/raids/onyxias-lair-overview"
+  ],
+  "by": "Wowhead’s loot guides",
+  "read": "2026-12-10",
+  "note": "Blizzard hides a raid item until a player loots it, so these lists grow. No page gives a drop chance. Bosses are named as the game names their encounters; where the reports use the boss’s own name, it is given under names.",
+  "names": {
+    "Priestess of the Eclipse": "Anara Chillwind",
+    "The Restoration of Ala’ro": "Elder Minderel",
+    "Sylvestris and Stormwraith": "Sylvestris Dusksong",
+    "Bandalar, Summit Guardian": "Bandalar"
+  },
+  "raids": {
+    "hyjal-summit": {
+      "Bandalar, Summit Guardian": [278202, 278209, 278208, 278519, 278215, 278210, 278203, 278212, 278509, 278204, 278211, 278206, 278213, 278205, 278207, 278513, 278214],
+      "Time-Lost Battalion": [278520, 278254, 278266],
+      "Old Gloomlurker": [278227, 278419, 278426, 278514, 278420, 278413, 278508, 278421, 278414, 278503, 278417, 278510, 278416, 278425, 278418, 278424],
+      "Kathris the Haunted": [278229, 278449, 278450, 279030, 279028, 279029],
+      "The Restoration of Ala’ro": [278317, 278312, 278541, 278313, 278319, 278480],
+      "Council of Thorns": [278269, 278259, 278456, 278443],
+      "The Wild King": [278477, 280213],
+      "Ancient of Decay": [278271, 278270, 278247, 279484, 278236, 279485, 278248, 278251, 278511, 278238, 279486, 278240, 278253, 272403],
+      "Sylvestris and Stormwraith": [278220, 278219, 278546, 278280, 278275],
+      "Gharalis the Abyssal": [278228, 280206, 279491, 278428, 278442, 278435, 278436, 278432],
+      "Priestess of the Eclipse": [278221, 278305, 278304, 278311, 278299, 278524, 278303],
+      "Tracker Stillwind": [278412, 278390, 279042, 279041],
+      "Nythus the Dreambound": [278405, 278475, 278429, 278473]
+    },
+    "barrow-deeps": {
+      "Chillhowl": [278666, 18204, 278616, 278611, 278656, 278657],
+      "Khalith the Dreadspinner": [278934, 278938, 279496],
+      "Amethrax": [278921, 278662],
+      "Elder Tangleclaw": [278669, 278668, 278963, 278962, 278947, 278961],
+      "Well of Sorrow": [278931],
+      "trash": [278992, 279512, 279511]
+    },
+    "onyxias-lair": {
+      "Onyxia": [228166, 17075, 17068, 278551, 228162, 228165, 17067, 17064, 18813, 18205, 17078, 278550, 279047, 278548, 278552, 278549, 279031, 279032, 279033]
+    }
+  },
+  "shards": {
+    "Chillhowl": "Corrupted Chillhowl Shard",
+    "Khalith the Dreadspinner": "Corrupted Dreadspinner Shard",
+    "Amethrax": "Corrupted Amethrax Shard",
+    "Elder Tangleclaw": "Corrupted Tangleclaw Shard"
+  },
+  "tokens": {
+    "Helm": "Onyxia",
+    "Pauldrons": "Kathris the Haunted",
+    "Boots": "Tracker Stillwind"
+  }
+}
