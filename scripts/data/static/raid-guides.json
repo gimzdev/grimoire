@@ -1,0 +1,1098 @@
+{
+  "_": "The first raids' bosses as players fight them: what each ability does, how the boss is killed, tricks, and what Blizzard has changed since the raids opened. Written in Grimoire's own words from the sources below (read on the day given): facts and ideas only, no text of theirs. lib/raid-guides.mjs puts each entry on its boss in data/encounters.json. s is the school (0 Physical, 1 Holy, 2 Fire, 3 Nature, 4 Frost, 5 Shadow, 6 Arcane), given only where a source states it; by names the creature that casts it.",
+  "read": "2026-12-13",
+  "sources": {
+    "wt": {
+      "name": "Warcraft Tavern’s boss guides",
+      "url": "https://www.warcrafttavern.com/forever/guides/raids/"
+    },
+    "progress": {
+      "name": "the guild Progress’s boss guides on Mobalytics",
+      "url": "https://mobalytics.gg/wow-forever/raids"
+    },
+    "blizzard": {
+      "name": "Blizzard’s hotfix posts",
+      "url": "https://us.forums.blizzard.com/en/wow/t/2403040"
+    }
+  },
+  "raids": {
+    "hyjal-summit": {
+      "changes": [
+        [
+          "2026-12-10",
+          "Every enemy in the raid hits 25% less hard in melee. The Snow Giants before the bosses: Frostbolt Volley hits 10 players instead of 15, 20% harder and less often, and Frost Nova deals half."
+        ]
+      ],
+      "bosses": {
+        "Bandalar, Summit Guardian": {
+          "is": "A centaur, the first boss. He opens the three wings.",
+          "needs": "Two tanks (boss, Treants), four or five healers, Magic dispels, area damage. Nature Resistance helps.",
+          "who": [
+            "Bandalar"
+          ],
+          "abilities": [
+            {
+              "n": "Wild Slash",
+              "s": 3,
+              "d": "Heavy Nature damage in a 15-yard cone in front of him. Only his tank stands in front."
+            },
+            {
+              "n": "Entangling Roots",
+              "s": 3,
+              "d": "Roots five players for 9 seconds with Nature damage. Magic: dispel it at once, because Heaven’s Wrath follows."
+            },
+            {
+              "n": "Heaven’s Wrath",
+              "s": 3,
+              "d": "Marks three players. Six seconds later lightning hits everyone within 10 yards of each. It cannot be dispelled: run out, and not onto another marked player."
+            },
+            {
+              "n": "Force of Nature",
+              "d": "A long channel that calls seven Treants. The second tank gathers them under the boss, out of his front, and the raid kills them before the next seven."
+            },
+            {
+              "n": "Thorns Aura",
+              "d": "Named in Blizzard’s post of December 10, which lowered its damage by 15%. The guides do not describe it."
+            }
+          ],
+          "fight": [
+            "The main tank turns him away from the raid. Melee and healers stand in a line behind him, ranged a little further back.",
+            "Dispel the roots fast. The three marked players then leave the group in different directions.",
+            "Treants die under the boss to area damage, each set before the next."
+          ],
+          "changes": [
+            [
+              "2026-12-10",
+              "His health and the Treants’ health are 20% lower. Thorns Aura deals 15% less."
+            ]
+          ],
+          "by": [
+            "wt",
+            "progress",
+            "blizzard"
+          ]
+        },
+        "Old Gloomlurker": {
+          "is": "A swamp lurker in a misty lake. The first boss of the Undergrove.",
+          "needs": "Two tanks (boss, Foglurker), five healers. Nature Resistance helps.",
+          "abilities": [
+            {
+              "n": "Unnerving Mist",
+              "d": "Nobody sees further than 24 yards here. Pings still show: use them to find each other."
+            },
+            {
+              "n": "Mournful Blow",
+              "d": "Knocks his target back and wipes its threat. Both tanks hold first and second place on threat so he stays put. A tree or a slope behind the tank stops the knock-back."
+            },
+            {
+              "n": "Gruesome Wail",
+              "s": 0,
+              "d": "Moderate Physical damage to everyone within 30 yards of him."
+            },
+            {
+              "n": "Beseech the Mists",
+              "d": "A 3-second cast, first about 30 seconds in, then every 40 to 45 seconds. A Mist-Forgotten Horror appears within 50 yards."
+            },
+            {
+              "n": "Writhing Agony",
+              "s": 3,
+              "by": "Mist-Forgotten Horror",
+              "d": "The Horror stands still and channels Nature damage on the whole raid every 2 seconds until it dies. It cannot be interrupted: find it and kill it."
+            },
+            {
+              "n": "Renewing Fog",
+              "d": "Adds near him heal 10% of their health every second. Keep him more than 30 yards from a Horror, and leave the Foglurker alone."
+            }
+          ],
+          "fight": [
+            "He and the Foglurker patrol unseen in the water. Stay out of the lake until everyone is ready; the tanks go in first. Leaving the water resets the fight.",
+            "The second tank holds the Foglurker for the whole fight with a healer of its own. Nobody attacks it.",
+            "When Beseech the Mists starts, players fan out all around the boss, find the Horror and kill it."
+          ],
+          "changes": [
+            [
+              "2026-12-10",
+              "Mist-Forgotten Horrors have 25% less health. Gruesome Wail deals 10% less."
+            ]
+          ],
+          "by": [
+            "wt",
+            "progress",
+            "blizzard"
+          ]
+        },
+        "Gharalis the Abyssal": {
+          "is": "An undead diemetradon on a platform over the water. Kathris the Haunted possesses him.",
+          "needs": "Two tanks who swap on the bleed, four or five healers for raid damage, strong single-target damage.",
+          "abilities": [
+            {
+              "n": "Vicious Bite",
+              "s": 0,
+              "d": "A heavy hit on the tank about every 20 seconds, then a bleed every second for 20 seconds. The tanks swap."
+            },
+            {
+              "n": "Rotting Spit",
+              "s": 5,
+              "d": "A 3-second cast. Three projectiles land near players: Shadow damage and an acid pool for 40 seconds. First at about 9 seconds, then every 15 to 20. The tank moves him off the pools."
+            },
+            {
+              "n": "Boiling Scream",
+              "s": 0,
+              "d": "A 2-second cast. Hits everyone within 60 yards, then light damage every 2 seconds for 30 seconds. He casts it again when that ends."
+            },
+            {
+              "n": "Reeking Miasma",
+              "s": 3,
+              "d": "Three random players are slowed by 30% and deal Nature damage to themselves and those near them. Jumping into the water removes it."
+            },
+            {
+              "n": "Unstable Possession",
+              "d": "After Kathris raises him again he deals 5% more damage and takes 20% more."
+            },
+            {
+              "n": "Piercing Wail",
+              "by": "Kathris the Haunted",
+              "d": "Stuns the raid as she flies off. The fight is over."
+            }
+          ],
+          "fight": [
+            "He swims below and cannot be targeted. Bring three Pearls of Elune from the bottom to the empty pedestals on the platform. A pearl can only be held for a short time; Druids in Aquatic Form are quick at it. Wait at the platform’s edge while he climbs up.",
+            "Tank him toward the edge, ranged spread out, melee loosely behind him. Wash Reeking Miasma off in the water.",
+            "At 0% health Kathris lands in the middle and only hits her tank. She stays 30 seconds. Bring her under 40% in that time and the fight ends.",
+            "If not, she enters his body and he rises with Unstable Possession. Kill him again and bring her under 40%."
+          ],
+          "tricks": [
+            "With high damage: keep every cooldown at the pull and use it when Kathris first appears. Under 40% within her 30 seconds ends the fight in one round.",
+            "With average damage: keep cooldowns longer than a minute for his second life, when he takes 20% more."
+          ],
+          "changes": [
+            [
+              "2026-12-10",
+              "Boiling Scream: the first hit deals 10% less, the damage over time 20% less."
+            ]
+          ],
+          "by": [
+            "wt",
+            "progress",
+            "blizzard"
+          ]
+        },
+        "Kathris the Haunted": {
+          "is": "A ghost, the last boss of the Undergrove. She starts at 40% health and is a damage check.",
+          "needs": "One or two tanks, four healers, as much damage as the raid has, slows and stuns, area damage, decurses, two players to interrupt. Tremor Totem, Fear Ward and Shadow Resistance help.",
+          "abilities": [
+            {
+              "n": "Soul Tether",
+              "d": "At 30%, 20% and 10% she teleports to the middle and channels for 30 seconds. Soul Rip marks 5, then 8, then 10 players."
+            },
+            {
+              "n": "Soul Rip",
+              "s": 5,
+              "d": "After 5 seconds the marked player and those near take heavy Shadow damage, a Shadow Vent pool stays on the spot, and a Phantasm walks from there to her."
+            },
+            {
+              "n": "Malady",
+              "s": 5,
+              "d": "Every Phantasm that reaches her puts a stack on the whole raid: Shadow damage every second for 5 seconds. Several stacks kill the raid."
+            },
+            {
+              "n": "Aura of Fear",
+              "d": "During the channel, anyone within 15 yards of her is feared for 3 seconds. Melee stand at the edge of their range."
+            },
+            {
+              "n": "Shrouding Bolt",
+              "s": 5,
+              "d": "A 1.5-second cast on the tank. Each one doubles the next for 25 seconds. It cannot be interrupted: swap tanks after each."
+            },
+            {
+              "n": "Shriek",
+              "s": 5,
+              "d": "A 2-second cast: heavy Shadow damage to all and 6 seconds of silence. Interrupt every one."
+            },
+            {
+              "n": "Tortured Mind",
+              "d": "A Curse on seven players for 12 seconds. If it runs out the player is mind-controlled, 50% faster on attacks and 80% on foot. Decurse."
+            },
+            {
+              "n": "Haunt",
+              "s": 5,
+              "d": "A 1.5-second cast, then Shadow damage to everyone every second for 5 seconds."
+            }
+          ],
+          "fight": [
+            "Split the room into three sectors, one for each Soul Tether. Before each one, move her 15 to 20 yards into the sector, so the raid is already away from the middle.",
+            "Marked players stand near each other, not on each other. Let the Phantasms walk closer together, then stun and slow them and kill them. They are Undead: a Paladin’s Holy Wrath stuns them all.",
+            "Kill the Phantasms of the first two Tethers."
+          ],
+          "tricks": [
+            "Third Tether: drop the ten Phantasms far from the middle, close together, stun them once, and ignore them. Everyone else stays on her with every cooldown.",
+            "Stop at about 10.5% and push her under 10% during a Haunt. The third Tether waits for the Haunt to end, which is a few more percent of damage.",
+            "The Tethers come at fixed health, so the raid picks the moment by holding damage."
+          ],
+          "by": [
+            "wt",
+            "progress"
+          ]
+        },
+        "Ancient of Decay": {
+          "is": "A tree guardian, the first boss of the Verdant Labyrinth. No adds.",
+          "needs": "Two tanks who swap, five healers, single-target damage, one player assigned to cleanse the Disease. Nature Resistance helps.",
+          "abilities": [
+            {
+              "n": "Rotting Breath",
+              "s": 3,
+              "d": "A cone in front of him. Each hit lowers healing received by 25% and stacks. It cannot be dispelled: the tanks swap at two stacks, and nobody else stands in front."
+            },
+            {
+              "n": "Mycosis",
+              "s": 3,
+              "d": "A Disease on three players at a time: Nature damage over time. When it is cleansed it leaves a field of red mushrooms, and stepping on a field gives Mycosis again."
+            },
+            {
+              "n": "Spore-Scarred",
+              "d": "Each time Mycosis is cleansed from you, you take 20% more Nature damage. It stacks and stays."
+            },
+            {
+              "n": "Putrefaction",
+              "d": "An 8-second channel. Large mushrooms keep appearing under players, grow and burst for heavy damage around them."
+            }
+          ],
+          "fight": [
+            "Face him to the wall. The raid stands in a line behind him.",
+            "A player with Mycosis walks out to the left (counter-clockwise) and is cleansed there by the one assigned player. Nobody else cleanses.",
+            "At Putrefaction the whole raid walks to the right (clockwise) together. A few steps each second are enough.",
+            "Start again from the new place. The left side stays clean."
+          ],
+          "changes": [
+            [
+              "2026-12-10",
+              "His health is 20% lower. Mycosis deals 20% less."
+            ]
+          ],
+          "by": [
+            "wt",
+            "progress",
+            "blizzard"
+          ]
+        },
+        "Time-Lost Battalion": {
+          "is": "Three bosses in turn: Vaelorian the demon hunter, Basaltus the mountain giant and Astraea the faerie dragon, with small adds.",
+          "needs": "Two tanks, four or five healers, cleave. Dispels for Magic, Curses and Poison.",
+          "who": [
+            "Vaelorian",
+            "Basaltus",
+            "Astraea"
+          ],
+          "abilities": [
+            {
+              "n": "Chaos Brand",
+              "s": 2,
+              "by": "Vaelorian",
+              "d": "Eight seconds of Fire damage on his tank, who drops a patch of Fel Fire every second. The tank keeps walking, along the room’s edge."
+            },
+            {
+              "n": "Fel Kindling",
+              "s": 2,
+              "by": "Vaelorian",
+              "d": "A Magic debuff on six players for 20 seconds that burns those near them. Dispel it."
+            },
+            {
+              "n": "Metamorphosis",
+              "by": "Vaelorian",
+              "d": "He turns into a demon, hovers and casts Chaotic Attack: fel meteors on random players that hit within 10 yards. Spread wide."
+            },
+            {
+              "n": "Boulder Toss",
+              "s": 0,
+              "by": "Basaltus",
+              "d": "He turns to a random player and rolls a huge boulder that way. It can kill in one hit: step sideways as he turns."
+            },
+            {
+              "n": "Avalanche Wave",
+              "s": 0,
+              "by": "Basaltus",
+              "d": "Throws the whole raid into the air with some damage. It cannot be avoided."
+            },
+            {
+              "n": "Curse of the Mountain",
+              "s": 5,
+              "by": "Basaltus",
+              "d": "A Curse that roots a player and deals Shadow damage over time. Decurse."
+            },
+            {
+              "n": "Phasic Rend",
+              "s": 6,
+              "by": "Astraea",
+              "d": "Stacks on her tank for 10 seconds, then hits the whole raid for 13% of each player’s health per stack. Swap before three stacks."
+            },
+            {
+              "n": "Arcane Bloom",
+              "s": 6,
+              "by": "Astraea",
+              "d": "A short debuff. When it ends the player is thrown up and an Arcane pool stays under them. Run far from the raid first."
+            },
+            {
+              "n": "Prismatic Aegis",
+              "s": 6,
+              "by": "Astraea",
+              "d": "She shields herself and the raid takes heavy Arcane damage until the shield breaks. Large Arcane pools appear meanwhile. Break the shield fast."
+            },
+            {
+              "n": "Poison Spear",
+              "by": "Dryad",
+              "d": "A Poison from the Dryad adds. Cleanse it."
+            }
+          ],
+          "fight": [
+            "The order is Vaelorian, Basaltus, Astraea, then all three again. The next one joins when the current one reaches 50%. The current one leaves at 35%.",
+            "After one full round, the next one joins only when the one before dies.",
+            "Tank Vaelorian near the entrance. A second tank is ready for Basaltus at Vaelorian’s 50%: Basaltus is fast and kills a healer in one hit.",
+            "Adds come three at a time: Archers, Druids of the Claw, Dryads, Huntresses, Treant Saplings. Switch to them and kill them."
+          ],
+          "changes": [
+            [
+              "2026-12-10",
+              "Chaotic Attack and Phasic Rend deal 10% less."
+            ]
+          ],
+          "by": [
+            "wt",
+            "progress",
+            "blizzard"
+          ]
+        },
+        "Sylvestris Dusksong": {
+          "enc": "Sylvestris and Stormwraith",
+          "is": "A night elf archer and Stormwraith, a hippogryph Wild God. They share one health pool. The last boss of the Verdant Labyrinth.",
+          "needs": "Two tanks, four or five healers, decurses. Mostly a check of damage and healing.",
+          "who": [
+            "Sylvestris Dusksong",
+            "Stormwraith"
+          ],
+          "abilities": [
+            {
+              "n": "Charged Shot",
+              "s": 0,
+              "by": "Sylvestris Dusksong",
+              "d": "Physical damage on her tank with a small knock-back."
+            },
+            {
+              "n": "Ricochet",
+              "s": 0,
+              "by": "Sylvestris Dusksong",
+              "d": "Hits a random player and jumps to players near. Ranged and healers stand about 10 yards apart."
+            },
+            {
+              "n": "Rain of Arrows",
+              "s": 0,
+              "by": "Sylvestris Dusksong",
+              "d": "Arrows fall on an area every second. Leave it, and do not bunch up while moving."
+            },
+            {
+              "n": "Rupture",
+              "s": 0,
+              "by": "Stormwraith",
+              "d": "A 10-second bleed on the tank."
+            },
+            {
+              "n": "Storm Leap",
+              "s": 3,
+              "by": "Stormwraith",
+              "d": "He leaps to a random player: Nature damage and a slow within 10 yards. The tank brings him back."
+            },
+            {
+              "n": "Ruination",
+              "s": 5,
+              "by": "Stormwraith",
+              "d": "A Curse on eight players for 10 seconds. If it runs out it kills. Decurse every one at once."
+            },
+            {
+              "n": "Lightning Aura",
+              "s": 3,
+              "by": "Stormwraith",
+              "d": "From 60%: light Nature damage to everyone near him."
+            }
+          ],
+          "fight": [
+            "100% to 75%: Sylvestris alone. Stormwraith is in the air.",
+            "75% to 60%: Stormwraith lands and she kneels, immune. Same places, still spread.",
+            "60% to 0%: she mounts him and both act. One tank each. The raid takes much more damage: stay spread and keep decursing."
+          ],
+          "by": [
+            "wt",
+            "progress"
+          ]
+        },
+        "Anara Chillwind": {
+          "enc": "Priestess of the Eclipse",
+          "is": "A night elf priestess, the first boss of the Southern Peaks. Two phases in turn: Lunar (Arcane) and Umbral (Shadow).",
+          "needs": "Two tanks who swap, five healers, Magic dispels with one player assigned to the tanks. Shadow Resistance helps.",
+          "abilities": [
+            {
+              "n": "Lunar Fire, Umbral Fire",
+              "d": "A 1.5-second cast on her tank. While it lasts the tank and the raid take heavy damage every 4 seconds. When dispelled it hits everyone within 20 yards of the tank."
+            },
+            {
+              "n": "Lunar Mark",
+              "s": 6,
+              "d": "Arcane damage over time on five players until it is dispelled. The dispel leaves a Collapsing Star on the spot: damage and a slow inside it."
+            },
+            {
+              "n": "Umbral Mark",
+              "s": 5,
+              "d": "Shadow damage over time on three players until it is dispelled. The dispel leaves an Umbral Collapse: a small black hole that drags players in and kills on touch."
+            },
+            {
+              "n": "Starfall",
+              "s": 6,
+              "d": "Lunar only. Stars land on players’ places after a short delay. Since December 10 a mark shows where."
+            },
+            {
+              "n": "Astral Bulwark, Umbral Bulwark",
+              "d": "Before a phase ends she absorbs damage and drains mana from those who hit her. Stop attacking, casters first."
+            },
+            {
+              "n": "Lunar Cascade",
+              "s": 6,
+              "d": "Ends Lunar. From the middle: damage to all and three knock-backs."
+            },
+            {
+              "n": "Singularity",
+              "s": 5,
+              "d": "Ends Umbral. A black hole in the middle pulls everyone in and deals damage over time. Touching the middle kills."
+            }
+          ],
+          "fight": [
+            "Tank her on the edge of the inner circle, facing in. The raid stands in a line behind her.",
+            "When Fire is cast on a tank, that tank walks out of the raid and is dispelled there. The other tank taunts.",
+            "Lunar: marked players step out to the left and are dispelled; the Mark’s damage is worse than the star. After each Starfall the whole raid moves to the right along the circle.",
+            "Before Lunar Cascade, heal everyone up and stand closer to her.",
+            "Umbral: place each black hole where it cuts nobody off, and leave it at once."
+          ],
+          "tricks": [
+            "Both phase enders can be avoided out of her sight, under the ramp to the building behind her.",
+            "The worst moment is Singularity together with the next Lunar Marks. Keep a Greater Healthstone or a Major Healing Potion for it."
+          ],
+          "changes": [
+            [
+              "2026-12-10",
+              "Her health is 20% lower. Lunar Cascade deals 20% less and Singularity’s damage over time 20% less. Starfall lands half a second later and shows where."
+            ],
+            [
+              "2026-12-11",
+              "Singularity, Starfall and Lunar Venting deal 35% less; Singularity and Starfall can be resisted. Lunar Mark hits five players instead of six, 7 seconds less often, for 4% less. Lunar Fire comes 2 seconds more often."
+            ]
+          ],
+          "by": [
+            "wt",
+            "progress",
+            "blizzard"
+          ]
+        },
+        "Elder Minderel": {
+          "enc": "The Restoration of Ala’ro",
+          "is": "The raid heals Ala’ro to full while Huntresses and waves of adds attack. Then Elder Minderel himself fights.",
+          "needs": "Two tanks, strong healers, decurses, one player with slows to kite the Druid of the Claw.",
+          "who": [
+            "Elder Minderel",
+            "Ala’ro"
+          ],
+          "abilities": [
+            {
+              "n": "Strength of the Moon",
+              "by": "Huntress",
+              "d": "Allies near a Huntress deal more damage. Keep the two Huntresses 30 yards apart."
+            },
+            {
+              "n": "Lucent Beam",
+              "by": "Huntress",
+              "d": "A beam on a player that hurts while they stand in it. Step out."
+            },
+            {
+              "n": "Lunar Rage",
+              "by": "Huntress",
+              "d": "At 50% health: a 5-second cast, then heavy pulsing damage around her. Switch to the other Huntress and step away."
+            },
+            {
+              "n": "Cyclone",
+              "by": "Elder Minderel",
+              "d": "He faces a direction and sends a large cyclone that stuns and hurts. It comes back the same way: step out of the line, then move him."
+            },
+            {
+              "n": "Prismatic Affliction",
+              "by": "Elder Minderel",
+              "d": "A Curse on four players for 10 seconds. When it runs out: heavy damage and less damage dealt for 15 seconds. Decurse at once."
+            },
+            {
+              "n": "Moonfire",
+              "by": "Elder Minderel",
+              "d": "Damage and a Magic debuff that ticks for 12 seconds. Heal through it."
+            },
+            {
+              "n": "Faerie Fire",
+              "by": "Elder Minderel",
+              "d": "Lowers his target’s armor a lot for 25 seconds. The other tank taunts."
+            },
+            {
+              "n": "Crystalize",
+              "by": "Ala’ro",
+              "d": "In the second phase Ala’ro keeps stunning Minderel and the adds for 10 seconds; they take 25% more Fire damage meanwhile."
+            }
+          ],
+          "fight": [
+            "Phase 1: Minderel is immune. A Huntress stands on each side. Bring one to 50%, switch at Lunar Rage, then finish both.",
+            "Adds come all fight. Blackthorne Sentinels are weak: kill them as they arrive. Druids of the Talon hurt Ala’ro: ranged kill them. The Druid of the Claw hits very hard: the kiter takes it, then the raid kills it. Tanks do not take it.",
+            "Phase 2 starts when Ala’ro is healed to 100%, so the raid chooses the moment. Wait until both Huntresses are dead.",
+            "Phase 2: one tank on Minderel, the other gathers adds. Druids of the Talon now run at the raid."
+          ],
+          "changes": [
+            [
+              "2026-12-10",
+              "Ala’ro has 10% less health to heal, Elder Minderel 10% less health, and Moonfire deals 10% less."
+            ]
+          ],
+          "by": [
+            "progress",
+            "blizzard"
+          ]
+        },
+        "Tracker Stillwind": {
+          "is": "A fight on a platform with an edge to fall from. The last boss of the Southern Peaks. Tight movement and heavy healing.",
+          "needs": "Two tanks who swap on Pierce Armor, strong healers.",
+          "abilities": [
+            {
+              "n": "Biting Chill",
+              "s": 4,
+              "d": "Light Frost damage to everyone all fight, and 10% slower movement."
+            },
+            {
+              "n": "Multi-Shot",
+              "d": "He turns to a random player (half a second), then channels for 4 seconds on everyone in front of him. Step to the side."
+            },
+            {
+              "n": "Serrated Barbs",
+              "d": "Six players are hit and bleed for 12 seconds."
+            },
+            {
+              "n": "Freezing Arrow",
+              "s": 4,
+              "d": "Frost Traps at three players’ feet, armed after 3 seconds. A sprung trap stuns for 6 seconds and leaves a patch of frost."
+            },
+            {
+              "n": "Howling Wind",
+              "d": "Pushes everyone one way, with a hard shove at the end. Run against it."
+            },
+            {
+              "n": "Burning Blade",
+              "s": 2,
+              "d": "A chance on his hits to deal heavy Fire damage around the tank. The tank stands apart from the raid."
+            },
+            {
+              "n": "Chilling Blade",
+              "s": 4,
+              "d": "A chance on his hits to put a stacking Frost damage over time and a slow on the tank."
+            },
+            {
+              "n": "Pierce Armor",
+              "d": "The tank’s armor is 75% lower for 15 seconds. The other tank taunts."
+            },
+            {
+              "n": "Enrage",
+              "d": "At about 15% health: more Physical damage and faster attacks."
+            }
+          ],
+          "fight": [
+            "The raid stands tight around him near the middle of the platform, never on the tank’s spot.",
+            "After Freezing Arrow the whole raid moves off the traps together, the tank first."
+          ],
+          "tricks": [
+            "Standing in the frost patch of a sprung trap takes most of Howling Wind’s shove away."
+          ],
+          "by": [
+            "progress"
+          ]
+        },
+        "Council of Thorns": {
+          "is": "Four druids with one health pool: Mave Whisperwind, Baelin Ashleaf, Lady Starsong and Elder Sendariel. Each has an aura of 20 yards.",
+          "needs": "Four tanks, interrupts, Magic dispels, Poison cleanses, area damage, a Hunter with Tranquilizing Shot (its book drops from Tracker Stillwind).",
+          "who": [
+            "Mave Whisperwind",
+            "Maeve Whisperwind",
+            "Baelin Ashleaf",
+            "Lady Starsong",
+            "Elder Sendariel"
+          ],
+          "abilities": [
+            {
+              "n": "Tranquility",
+              "by": "Mave Whisperwind",
+              "d": "A 1.5-second cast that heals the whole council for a huge amount. Interrupt every cast."
+            },
+            {
+              "n": "Lunar Guidance",
+              "by": "Mave Whisperwind",
+              "d": "Aura: council members within 20 yards deal 15% more damage."
+            },
+            {
+              "n": "Dire Cat Form",
+              "s": 0,
+              "by": "Baelin Ashleaf",
+              "d": "30 seconds: two Rakes (a strong 6-second bleed), three Ferocious Bites, one Rip (a 21-second bleed) and Tiger’s Fury (30% more Physical damage for 30 seconds). Remove Tiger’s Fury with Tranquilizing Shot."
+            },
+            {
+              "n": "Dire Bear Form",
+              "s": 0,
+              "by": "Baelin Ashleaf",
+              "d": "30 seconds: five Mauls (about 10,150 more damage on his next hit) and one Empowering Roar. At the end he is stunned for 10 seconds and takes 25% more."
+            },
+            {
+              "n": "Empowering Roar",
+              "by": "Baelin Ashleaf",
+              "d": "Every council member in his line of sight deals 10% more damage. It stacks."
+            },
+            {
+              "n": "Savage Guidance",
+              "by": "Baelin Ashleaf",
+              "d": "Aura: council members within 20 yards take 5% less damage."
+            },
+            {
+              "n": "Moonfire",
+              "s": 6,
+              "by": "Lady Starsong",
+              "d": "1,700 Arcane damage at once and every 3 seconds. Magic: dispel it at once. The dispel leaves a pool that raises Arcane damage taken by 25%; step out."
+            },
+            {
+              "n": "Starsurge",
+              "s": 6,
+              "by": "Lady Starsong",
+              "d": "A 3-second cast: massive Arcane damage on her target. Arcane Wrath is her 1.5-second filler."
+            },
+            {
+              "n": "Mass Insect Swarm",
+              "s": 3,
+              "by": "Lady Starsong",
+              "d": "A Poison on ten players for 21 seconds: 25% less chance to hit and Nature damage every 3 seconds. Cleanse."
+            },
+            {
+              "n": "Astral Influence",
+              "by": "Lady Starsong",
+              "d": "Aura: players within 20 yards lose 75 Arcane and Nature resistance and take 25% more of both."
+            },
+            {
+              "n": "Force of Nature",
+              "by": "Elder Sendariel",
+              "d": "A green circle on his target, then six Treants. He casts it often."
+            },
+            {
+              "n": "Hurricane",
+              "s": 3,
+              "by": "Elder Sendariel",
+              "d": "A 3-second cast at a random player’s place: a 50% slow and heavy Nature damage every 2 seconds, for 30 seconds. Everyone leaves it, tanks too."
+            },
+            {
+              "n": "Barkskin",
+              "by": "Elder Sendariel",
+              "d": "From 10 seconds in and every 20 seconds: one council member takes 75% less damage for 30 seconds."
+            },
+            {
+              "n": "Emerald Influence",
+              "by": "Elder Sendariel",
+              "d": "Aura: players within 20 yards receive 15% less healing."
+            }
+          ],
+          "fight": [
+            "Keep the four apart, each with its own tank. Healers and ranged stand loosely around the middle.",
+            "Mave: a tank who can interrupt, with two more players as back-up. She does little else.",
+            "Lady Starsong: dispel Moonfire on her tank at once.",
+            "Elder Sendariel is the raid’s main target because of his Treants: steady cleave and area damage. Hold area damage until his tank has threat. A Paladin suits as his tank.",
+            "When Barkskin is on Sendariel and few Treants are up, ranged switch to another druid for its 30 seconds."
+          ],
+          "tricks": [
+            "Tank Baelin behind the pillar. Empowering Roar needs line of sight, so the other three never get it. Progress, who found it, think this may not be intended.",
+            "Lady Starsong can be tanked from outside her aura by a Warlock in Stamina gear.",
+            "Save big cooldowns, explosives and trinkets for when about three sets of Treants have built up."
+          ],
+          "by": [
+            "progress"
+          ]
+        },
+        "Nythus the Dreambound": {
+          "is": "A green dragon with a mana bar. At full mana he gives the raid a burn window.",
+          "needs": "Two tanks who swap at two stacks of Breath of Decay, crowd control for the roots.",
+          "abilities": [
+            {
+              "n": "Rootbound Agony",
+              "s": 3,
+              "d": "Nature damage to the whole raid every 2 seconds, all fight."
+            },
+            {
+              "n": "Breath of Decay",
+              "s": 3,
+              "d": "A breath on his tank: Nature damage and 60% more Nature damage taken per stack."
+            },
+            {
+              "n": "Emerald Lightning",
+              "s": 3,
+              "d": "Hits a random ranged player and jumps to a player near. Ranged spread out."
+            },
+            {
+              "n": "Crushing Brambles",
+              "d": "Roots six players. Each root casts for 20 seconds and then kills its player. Kill the roots; crowd control stops their cast. A rooted player can hit their own root."
+            },
+            {
+              "n": "Unstable Dream",
+              "d": "At 100% mana, a 5-second cast: everyone is knocked back, then regenerates mana ten times faster with 15% haste for 30 seconds."
+            },
+            {
+              "n": "Dreamless Waking",
+              "d": "After Unstable Dream he is stunned for 10 seconds and takes double damage."
+            }
+          ],
+          "fight": [
+            "Face him to one side. Melee and healers stand together on the other side, ranged spread.",
+            "Kill every root in time. The tank on him can be rooted too.",
+            "Spend mana freely before Unstable Dream and keep cooldowns for Dreamless Waking. He casts Brambles just before it; they can wait for those 10 seconds."
+          ],
+          "tricks": [
+            "On December 12 Progress reported two things they take for bugs: his mana stops for good after the first Unstable Dream, so there is one burn window; and with only three or four ranged outside and everyone else in melee, the lightning and the roots are easy."
+          ],
+          "by": [
+            "progress"
+          ]
+        },
+        "The Wild King": {
+          "is": "Valdrus Blackthorne, the last boss, and the hardest. He takes the forms of three Wild Gods, then all at once.",
+          "needs": "Two or three tanks, Poison cleanses, Tremor Totems, Shamans for Grounding Totem in the tank’s group. Nature Resistance for the end.",
+          "who": [
+            "Valdrus Blackthorne"
+          ],
+          "abilities": [
+            {
+              "n": "Silken Tomb",
+              "by": "Spider Form",
+              "d": "Roots five players and puts a cocoon on each. Break the cocoons with area damage."
+            },
+            {
+              "n": "Malignancy",
+              "s": 3,
+              "by": "Spider Form",
+              "d": "A Poison on five players: Nature damage every 3 seconds for 30 seconds. Cleanse."
+            },
+            {
+              "n": "Dreadful Screech",
+              "by": "Dread Raven Form",
+              "d": "Fears five players for 10 seconds. Tremor Totem, Cleanse and Dispel Magic remove it."
+            },
+            {
+              "n": "Dire Laceration",
+              "by": "Dread Raven Form",
+              "d": "On the tank: heavy damage every 2 seconds and 50% less healing received, for 30 seconds. Swap."
+            },
+            {
+              "n": "Savage Slam",
+              "by": "Thunder Lizard Form",
+              "d": "He charges a random player and casts for 3 seconds, then stuns and hurts everyone near. Move away."
+            },
+            {
+              "n": "Chain Lightning",
+              "s": 3,
+              "by": "Thunder Lizard Form",
+              "d": "Massive Nature damage on his target that jumps to players near and grows with each jump. Only the tank may be hit. A Grounding Totem in the tank’s group takes it."
+            },
+            {
+              "n": "Dreamfall",
+              "s": 3,
+              "d": "From about 85%: Nature damage to the whole raid every 2 seconds, to the end."
+            },
+            {
+              "n": "Convoke the Spirits",
+              "d": "From about 65%: a Wild Spirit every 8 seconds from the room’s edge. It follows one player slowly and explodes within 10 yards of them, killing everyone near."
+            },
+            {
+              "n": "Wild Form",
+              "d": "At 45%, after a 15-second cast, to the end: Malignancy, Dreadful Screech, Dire Laceration and Chain Lightning together, plus Assimilation."
+            },
+            {
+              "n": "Assimilation",
+              "s": 3,
+              "d": "Three large pools within 50 yards of him. They hurt players and heal him for the same amount. Leave them at once."
+            }
+          ],
+          "fight": [
+            "Until 45% he changes form every 30 seconds, at random, never the same twice in a row.",
+            "Spider: stack on him, cleanse, break the cocoons. Raven: stack, Tremor Totem about 15 seconds in, swap tanks on Dire Laceration. Thunder Lizard: ranged and healers spread behind him; tanks and melee keep to their own sides, far apart.",
+            "Wild Spirits: the followed player sees a blue beam and a debuff, and runs far. Lead spirits through the boss so melee can cleave them. Ranged put damage over time on every spirit at once.",
+            "Wild Form: keep him near the middle and stay out of the pools. Dire Laceration is on both tanks nearly all the time."
+          ],
+          "tricks": [
+            "Two Shamans with Grounding Totem in the tank’s group switch Chain Lightning off. Without them, never stand on another player.",
+            "A third tank eases Dire Laceration in Wild Form.",
+            "Move him only in Spider Form. In the other forms his tank abilities can land on random players.",
+            "Healers save mana for Wild Form; damage dealers do the cleansing and dispelling. Nature Resistance Totem or Aspect of the Wild and a Magic Resistance Potion help at the end."
+          ],
+          "changes": [
+            [
+              "2026-12-10",
+              "Dreamfall deals 10% less. A bug that sometimes stopped Dreamfall or Convoke the Spirits is fixed."
+            ]
+          ],
+          "by": [
+            "progress",
+            "blizzard"
+          ]
+        }
+      }
+    },
+    "barrow-deeps": {
+      "changes": [
+        [
+          "2026-12-10",
+          "Every enemy in the raid hits 25% less hard in melee. Before the bosses: Deepfrost Webspinner’s Poison Spray deals 12% less, Deepfrost Matriarch’s Poison Charge ticks less often, Deepscar Wendigo’s Frost Breath deals 10% less, Deepscar Hunter’s Rend Flesh 10% less. Deepscar Brute: War Stomp 30% less, Cleave 40% less and on 3 targets instead of 5, Execute 30% less."
+        ],
+        [
+          "2026-12-11",
+          "The two enemies right outside the Winterspring portal are gone."
+        ]
+      ],
+      "bosses": {
+        "Chillhowl": {
+          "is": "An overgrown yeti, the first boss from the Winterspring entrance. A race against the cold.",
+          "needs": "Two tanks who swap, two healers. A group of mostly melee has a hard time.",
+          "abilities": [
+            {
+              "n": "Bitter Cold",
+              "d": "Stacks on the tanks and never runs out. Each stack makes Rime Slam hit harder."
+            },
+            {
+              "n": "Rime Slam",
+              "d": "A heavy single hit on his target. After each one the other tank taunts."
+            },
+            {
+              "n": "Snow boulders",
+              "d": "Thrown at a random player: heavy damage and a knock-back within 5 yards. Step out of the landing spot."
+            },
+            {
+              "n": "Stalagmite Upheaval",
+              "d": "Two stalagmites fly at random players and hit within 5 yards. They cannot be avoided: stay spread."
+            },
+            {
+              "n": "Frigid Squall",
+              "d": "Pulls everyone within 35 yards toward him for 10 seconds, with a Blizzard on the same area. He then smashes the ground: heavy damage within 20 yards and a void zone under those hit."
+            }
+          ],
+          "fight": [
+            "Clear the room first. Tank him in a corner so the raid has the rest of the room.",
+            "During Frigid Squall run away from him: running beats the pull. Be more than 20 yards away when it ends. Ranged and healers can stand outside the 35 yards.",
+            "Kill him before Bitter Cold is too high or void zones cover the floor."
+          ],
+          "changes": [
+            [
+              "2026-12-10",
+              "His health is 20% lower and Blizzard deals 10% less. Stalagmite Upheaval no longer hits a player twice."
+            ]
+          ],
+          "by": [
+            "wt",
+            "blizzard"
+          ]
+        },
+        "Elder Tangleclaw": {
+          "is": "A Blackmaw shaman. His totems decide the fight.",
+          "needs": "One or two tanks, two healers, burst damage. Totems are immune to debuffs, so damage over time does little to them.",
+          "abilities": [
+            {
+              "n": "Chain Lightning",
+              "d": "On random players all fight. It jumps within 5 yards: stay spread."
+            },
+            {
+              "n": "Fire Totem",
+              "s": 2,
+              "d": "A Fire Nova every few seconds, each stronger than the last. Kill it first."
+            },
+            {
+              "n": "Wind Totem",
+              "d": "Gives him attack speed that stacks. Kill it second."
+            },
+            {
+              "n": "Water Totem",
+              "d": "Shuts a player in a bubble (Crushing Waters): they cannot act and take damage every 1.5 seconds. Break the bubble at once."
+            },
+            {
+              "n": "Earth Totem",
+              "d": "Calls a pack of Raging Rumblers that run for the healers. Kill the totem early or have a tank gather them."
+            },
+            {
+              "n": "Totemic Resurgence",
+              "d": "At 30% health: all four totems at once. A totem already standing is healed to full instead."
+            }
+          ],
+          "fight": [
+            "He sets two totems at a time. Kill order: Fire, Wind, Water, Earth.",
+            "Have no Fire or Wind Totem standing when he reaches 30%.",
+            "After Totemic Resurgence he keeps setting totems. Keep the same order to the end."
+          ],
+          "changes": [
+            [
+              "2026-12-10",
+              "His health, the four totems’ health and the Crushing Waters bubble’s health are 20% lower."
+            ]
+          ],
+          "by": [
+            "wt",
+            "blizzard"
+          ]
+        },
+        "Khalith the Dreadspinner": {
+          "is": "Two spiders, Khalith and Broodweaver Arrax. They must die close together.",
+          "needs": "One tank, two healers who heal groups well, Poison cleanses, and slows on Khalith all the time (Frostbolt, Concussive Shot).",
+          "who": [
+            "Khalith the Dreadspinner",
+            "Broodweaver Arrax"
+          ],
+          "abilities": [
+            {
+              "n": "Fixate",
+              "by": "Khalith the Dreadspinner",
+              "d": "Khalith cannot be tanked. It runs at one player. That player kites it; everyone else keeps it slowed."
+            },
+            {
+              "n": "Coiled Gallows",
+              "by": "Khalith the Dreadspinner",
+              "d": "If Khalith reaches its target it wraps them in a cocoon. Break the cocoon."
+            },
+            {
+              "n": "Dreadful Pierce",
+              "by": "Broodweaver Arrax",
+              "d": "A massive hit on the tank. Use a defensive cooldown and heal up at once."
+            },
+            {
+              "n": "Ruinous Blight",
+              "s": 3,
+              "d": "Heavy Nature damage to everyone at once, then a mild Poison. Heal first, cleanse second."
+            },
+            {
+              "n": "Enrage",
+              "d": "When one spider dies the other enrages."
+            }
+          ],
+          "fight": [
+            "Tank Arrax in the middle. The outer ring is web and slows players, so the room is small.",
+            "The player Khalith follows leads it over Arrax, so the raid hits both.",
+            "Bring both low together and kill them within seconds of each other."
+          ],
+          "changes": [
+            [
+              "2026-12-10",
+              "Khalith and Broodweaver Arrax have 10% less health. Ruinous Blight’s first hit deals 10% less."
+            ]
+          ],
+          "by": [
+            "wt",
+            "blizzard"
+          ]
+        },
+        "Well of Sorrow": {
+          "is": "An elemental, usually the last of the five open bosses. A race against an enrage timer.",
+          "needs": "One tank, two healers, as much damage as possible. Frost Resistance helps.",
+          "abilities": [
+            {
+              "n": "Power Overwhelming",
+              "d": "On three players: their abilities cost nothing and they gain haste that stacks, but they and everyone within 8 yards take damage that stacks too."
+            },
+            {
+              "n": "Corrupted Tears",
+              "d": "Elite adds, three at a time. A dead Tear leaves a puddle. Standing in a puddle removes Power Overwhelming."
+            },
+            {
+              "n": "Merciless Flood",
+              "s": 4,
+              "d": "Frost damage to the whole raid."
+            },
+            {
+              "n": "Hydraulic Press",
+              "s": 4,
+              "d": "Heavy Frost damage on the tank."
+            }
+          ],
+          "fight": [
+            "Everyone keeps a place of their own, 8 yards from the next player. Melee stand all around the boss.",
+            "Players with Power Overwhelming deal as much damage as they can, then step into a puddle before the damage kills them. There are always enough puddles.",
+            "Kill the Tears as they come."
+          ],
+          "tricks": [
+            "A healer with Power Overwhelming can cast the most expensive heals for free, which carries the raid through high stacks."
+          ],
+          "changes": [
+            [
+              "2026-12-10",
+              "Its health and the Corrupted Tears’ health are 20% lower. Power Overwhelming deals 20% less per stack."
+            ]
+          ],
+          "by": [
+            "wt",
+            "blizzard"
+          ]
+        },
+        "Amethrax": {
+          "is": "A crystal giant. His crystals stay, so the room shrinks as the fight goes on.",
+          "needs": "Two tanks who swap, two healers.",
+          "abilities": [
+            {
+              "n": "Geode Pulse",
+              "s": 6,
+              "d": "Cast twice in a row: Arcane damage to everyone, at any range."
+            },
+            {
+              "n": "Amethyst Attunement",
+              "d": "Pulls all small crystals to him, hurting anyone in their path, and makes an Unstable Amethyst that deals heavy damage near it."
+            },
+            {
+              "n": "Crystal Breaker",
+              "d": "Cast three times in a row: heavy damage in front of him. Each hit adds Jagged Wounds, which raises the next one. Three stacks kill most tanks."
+            },
+            {
+              "n": "Amethyst Expulsion",
+              "d": "Throws small crystals across the room and makes another Unstable Amethyst."
+            }
+          ],
+          "fight": [
+            "Clear the room first. One tank stands in front of him, back to a wall, the other behind him. Never both in front.",
+            "Swap after Jagged Wounds has dropped from the other tank.",
+            "After each Unstable Amethyst the tank moves him and the raid away from it, along the wall."
+          ],
+          "changes": [
+            [
+              "2026-12-10",
+              "Geode Pulse deals 10% less."
+            ]
+          ],
+          "by": [
+            "wt",
+            "blizzard"
+          ]
+        }
+      }
+    },
+    "onyxias-lair": {
+      "bosses": {
+        "Onyxia": {
+          "fight": [
+            "In Forever she can be taunted and is not immune to Fire, as Warcraft Tavern’s guide notes: raid bosses have no damage immunities here.",
+            "100% to 65%: only the tank stands in front of her, back to the far wall. Everyone else runs in clear of her tail and stands at her sides.",
+            "65% to 40%: she is in the air. Tanks gather the whelps at the eggs and the raid kills them with area damage. Stay spread for her Fireballs, and watch where she hovers: a Deep Breath crosses the cave in a straight line from there.",
+            "40% to 0%: she lands. The tank takes her back to the wall and builds threat before anyone attacks. Stand between the cracks in the floor, and keep Tremor Totems and Fear Ward ready for Bellowing Roar."
+          ],
+          "by": [
+            "wt"
+          ]
+        }
+      }
+    }
+  },
+  "loot": {
+    "said": "2026-12-11",
+    "due": "2026-12-14",
+    "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/2447823",
+    "text": "Blizzard is changing most raid drops. It expects the work to be done on Monday, December 14: more useful items from the first half of each raid, and somewhat higher item levels in the second half. It asks raiders to keep their drops until then."
+  }
+}
